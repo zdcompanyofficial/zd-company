@@ -1,0 +1,242 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800&family=Inter:wght@300;400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: #121215;
+    color: #F4F4F6;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.logo, .hero h1, .section-title, .coming-soon-box h2, .card h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px 6%;
+    background-color: #18181C;
+    border-bottom: 1px solid #2A2A32;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 20px;
+    letter-spacing: 2px;
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+nav a {
+    color: #9CA3AF;
+    text-decoration: none;
+    margin-left: 32px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    transition: 0.2s;
+}
+
+nav a:hover, nav a.active {
+    color: #FFFFFF;
+}
+
+.hero {
+    padding: 130px 6%;
+    background-color: #18181C;
+    border-bottom: 1px solid #2A2A32;
+    text-align: left;
+}
+
+.hero-tag {
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #9CA3AF;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+    display: block;
+}
+
+.hero h1 {
+    font-size: 56px;
+    letter-spacing: -1px;
+    line-height: 1.1;
+    margin-bottom: 20px;
+    color: #FFFFFF;
+}
+
+.hero p {
+    color: #A1A1AA;
+    max-width: 540px;
+    margin-bottom: 36px;
+    font-size: 15px;
+    font-weight: 300;
+}
+
+.buttons a {
+    padding: 14px 32px;
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-right: 12px;
+    margin-bottom: 10px;
+    display: inline-block;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.btn-primary {
+    background-color: #F4F4F6;
+    color: #121215;
+    border: 1px solid #F4F4F6;
+}
+
+.btn-primary:hover {
+    background-color: #D4D4D8;
+    border-color: #D4D4D8;
+}
+
+.btn-outline {
+    background-color: transparent;
+    border: 1px solid #4B4B57;
+    color: #F4F4F6;
+}
+
+.btn-outline:hover {
+    border-color: #FFFFFF;
+    background-color: #202026;
+}
+
+.container {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 80px 6%;
+    flex: 1;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    border-bottom: 1px solid #2A2A32;
+    padding-bottom: 16px;
+    margin-bottom: 40px;
+}
+
+.section-title {
+    font-size: 28px;
+    letter-spacing: 1px;
+}
+
+.section-subtitle {
+    color: #9CA3AF;
+    font-size: 12px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.coming-soon-box {
+    background-color: #18181C;
+    border: 1px solid #2A2A32;
+    padding: 90px 20px;
+    text-align: center;
+}
+
+.coming-soon-box h2 {
+    font-size: 42px;
+    letter-spacing: 6px;
+    color: #FFFFFF;
+    margin-bottom: 14px;
+}
+
+.coming-soon-box p {
+    color: #A1A1AA;
+    font-size: 14px;
+    max-width: 480px;
+    margin: 0 auto 30px auto;
+}
+
+.grid-2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background-color: #18181C;
+    border: 1px solid #2A2A32;
+    padding: 32px;
+    transition: 0.2s;
+}
+
+.card:hover {
+    border-color: #6E6E7E;
+    background-color: #1D1D22;
+}
+
+.card h3 {
+    font-size: 18px;
+    letter-spacing: 1px;
+    margin-bottom: 14px;
+    color: #FFFFFF;
+}
+
+.card p, .card li {
+    color: #A1A1AA;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.card ul {
+    padding-left: 18px;
+}
+
+.notice-list {
+    border-top: 1px solid #2A2A32;
+}
+
+.notice-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 0;
+    border-bottom: 1px solid #2A2A32;
+    font-size: 14px;
+    color: #E4E4E7;
+}
+
+.notice-date {
+    color: #9CA3AF;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+footer {
+    padding: 35px 6%;
+    background-color: #18181C;
+    border-top: 1px solid #2A2A32;
+    color: #9CA3AF;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
